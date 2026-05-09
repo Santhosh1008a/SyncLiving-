@@ -31,8 +31,8 @@ export function Dashboard() {
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="glass-strong rounded-3xl p-6 shadow-elegant">
             <div className="flex items-center justify-between mb-6">
               <div>
-                <div className="text-xs text-muted-foreground">Society Overview</div>
-                <div className="text-xl font-semibold">Aurélia Heights</div>
+                <div className="text-xs text-muted-foreground">Community overview</div>
+                <div className="text-xl font-semibold">Sample Heights · Demo</div>
               </div>
               <div className="flex gap-2 text-xs">
                 <span className="glass rounded-lg px-3 py-1.5">Last 30 days</span>
@@ -41,10 +41,10 @@ export function Dashboard() {
             </div>
             <div className="grid md:grid-cols-4 gap-4">
               {[
-                { label: "Collections", value: "₹18.4L", delta: "+12%" },
-                { label: "Visitors", value: "2,341", delta: "+8%" },
-                { label: "Open tickets", value: "14", delta: "-22%" },
-                { label: "Occupancy", value: "94%", delta: "+1.2%" },
+                { label: "Collections", value: "On track", delta: "this month" },
+                { label: "Visitors today", value: "Sample data", delta: "demo" },
+                { label: "Open tickets", value: "Few pending", delta: "preview" },
+                { label: "Occupancy", value: "Healthy", delta: "preview" },
               ].map((s) => (
                 <div key={s.label} className="glass rounded-2xl p-4">
                   <div className="text-xs text-muted-foreground">{s.label}</div>
