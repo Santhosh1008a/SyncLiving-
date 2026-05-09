@@ -10,7 +10,7 @@ const items = [
 
 export function Security() {
   return (
-    <section id="security" className="relative py-28 bg-[oklch(0.13_0.03_265)]">
+    <section id="security" className="relative py-28">
       <div className="absolute inset-0 grid-bg opacity-40" />
       <div className="relative mx-auto max-w-7xl px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
