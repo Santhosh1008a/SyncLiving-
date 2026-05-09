@@ -3,9 +3,9 @@ import { Lock, KeyRound, Building, CreditCard } from "lucide-react";
 
 const items = [
   { icon: KeyRound, title: "Role-based access", desc: "Granular permissions for residents, committee, security and vendors." },
-  { icon: Building, title: "Society-level isolation", desc: "Each community is fully sandboxed — data never crosses boundaries." },
-  { icon: CreditCard, title: "Secure payments", desc: "PCI-DSS compliant gateways with audit-grade transaction logs." },
-  { icon: Lock, title: "Encrypted systems", desc: "End-to-end encryption at rest and in transit. SOC 2 audited." },
+  { icon: Building, title: "Society-level isolation", desc: "Each community's data stays within its own boundary — no cross-leak." },
+  { icon: CreditCard, title: "Secure payment integrations", desc: "Payments handled through trusted gateways with clear transaction logs." },
+  { icon: Lock, title: "Encrypted communications", desc: "Privacy-first architecture with encryption in transit by default." },
 ];
 
 export function Security() {
@@ -16,8 +16,8 @@ export function Security() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <div className="text-xs uppercase tracking-[0.2em] text-primary">Security & Privacy</div>
-            <h2 className="mt-3 text-3xl md:text-5xl font-semibold tracking-tight">Built like a bank.<br /><span className="text-gradient">Feels like a home.</span></h2>
-            <p className="mt-5 text-muted-foreground max-w-lg">Aurix is engineered with enterprise-grade security so your residents and finances stay protected — quietly, in the background.</p>
+            <h2 className="mt-3 text-3xl md:text-5xl font-semibold tracking-tight">Privacy-first by design.<br /><span className="text-gradient">Calm by default.</span></h2>
+            <p className="mt-5 text-muted-foreground max-w-lg">SyncLiving is built so your residents and operations stay protected — with sensible defaults, clear access boundaries and no unnecessary data collection.</p>
           </motion.div>
           <div className="grid sm:grid-cols-2 gap-4">
             {items.map((it, i) => (
