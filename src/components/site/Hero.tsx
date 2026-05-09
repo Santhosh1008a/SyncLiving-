@@ -16,7 +16,7 @@ export function Hero() {
             className="inline-flex items-center gap-2 glass rounded-full px-3 py-1.5 text-xs text-muted-foreground"
           >
             <Sparkles className="size-3.5 text-primary" />
-            New · AI Society Assistant 2.0
+            Early access · AI for apartment communities
           </motion.div>
 
           <motion.h1
@@ -25,8 +25,8 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.05 }}
             className="mt-6 text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight leading-[1.05]"
           >
-            Smart living,<br />
-            <span className="text-gradient">elegantly managed.</span>
+            Apartment living,<br />
+            <span className="text-gradient">in perfect sync.</span>
           </motion.h1>
 
           <motion.p
@@ -35,7 +35,7 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.15 }}
             className="mt-6 text-lg text-muted-foreground max-w-xl"
           >
-            Aurix is the AI-powered platform powering modern apartment communities — visitors, parking, payments, security and people, unified into one beautiful experience.
+            SyncLiving brings visitors, parking, payments and security into one calm interface — built for modern apartment communities and the people who run them.
           </motion.p>
 
           <motion.div
@@ -45,7 +45,7 @@ export function Hero() {
             className="mt-8 flex flex-wrap gap-3"
           >
             <a href="#contact" className="group inline-flex items-center gap-2 rounded-xl bg-hero-gradient px-5 py-3 text-sm font-medium text-primary-foreground shadow-glow hover:opacity-90 transition">
-              Request Demo
+              Get Early Access
               <ArrowRight className="size-4 group-hover:translate-x-0.5 transition" />
             </a>
             <a href="#features" className="inline-flex items-center gap-2 rounded-xl glass px-5 py-3 text-sm font-medium hover:bg-white/5 transition">
@@ -57,13 +57,13 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.5 }}
-            className="mt-10 flex items-center gap-6 text-xs text-muted-foreground"
+            className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted-foreground"
           >
-            <div>Trusted by <span className="text-foreground font-medium">320+</span> societies</div>
-            <div className="h-4 w-px bg-border" />
-            <div><span className="text-foreground font-medium">99.99%</span> uptime</div>
-            <div className="h-4 w-px bg-border" />
-            <div>SOC 2 · ISO 27001</div>
+            <div>Built for <span className="text-foreground font-medium">modern</span> apartment communities</div>
+            <div className="h-4 w-px bg-border hidden sm:block" />
+            <div>Privacy-first architecture</div>
+            <div className="h-4 w-px bg-border hidden sm:block" />
+            <div>Designed for residents, admins & security</div>
           </motion.div>
         </div>
 
@@ -76,7 +76,7 @@ export function Hero() {
             className="absolute inset-0 m-auto w-[340px] glass-strong rounded-3xl p-5 shadow-elegant"
           >
             <div className="flex items-center justify-between text-xs text-muted-foreground">
-              <span>Aurix · Resident</span>
+              <span>SyncLiving · Resident</span>
               <span className="size-2 rounded-full bg-emerald-400" />
             </div>
             <div className="mt-4 rounded-2xl bg-hero-gradient p-5 text-primary-foreground">

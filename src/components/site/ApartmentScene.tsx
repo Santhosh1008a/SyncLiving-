@@ -42,7 +42,7 @@ export function ApartmentScene() {
           </div>
           <h2 className="text-3xl md:text-5xl font-semibold tracking-tight">A living, breathing community</h2>
           <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">
-            Watch the Aurix ecosystem in motion — visitors, vehicles, deliveries and security working in perfect harmony.
+            A glimpse of SyncLiving in motion — visitors, vehicles, deliveries and security working in quiet harmony.
           </p>
         </motion.div>
 
@@ -103,7 +103,7 @@ export function ApartmentScene() {
 
               {/* Gate */}
               <rect x="345" y="260" width="110" height="60" fill="oklch(0.22 0.03 265)" stroke="oklch(0.72 0.18 245)" strokeWidth="1.5" rx="4" />
-              <text x="400" y="285" textAnchor="middle" fill="oklch(0.78 0.16 200)" fontSize="10" fontFamily="monospace">AURIX GATE</text>
+              <text x="400" y="285" textAnchor="middle" fill="oklch(0.78 0.16 200)" fontSize="10" fontFamily="monospace" letterSpacing="2">SYNC GATE</text>
               <motion.rect
                 x="350" y="295" width="100" height="3" fill="oklch(0.78 0.16 200)"
                 animate={{ opacity: [0.4, 1, 0.4] }} transition={{ duration: 2, repeat: Infinity }}

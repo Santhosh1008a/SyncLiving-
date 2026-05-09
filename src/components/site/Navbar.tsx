@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
-import { Building2, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 import { useState } from "react";
+import { ThemeToggle } from "./ThemeToggle";
+import { BrandMark } from "./BrandMark";
 
 const links = [
   { label: "Features", href: "#features" },
@@ -21,11 +23,9 @@ export function Navbar() {
     >
       <div className="mx-auto mt-4 max-w-7xl px-4">
         <div className="glass-strong rounded-2xl px-5 py-3 flex items-center justify-between">
-          <a href="#" className="flex items-center gap-2">
-            <div className="size-9 rounded-xl bg-hero-gradient grid place-items-center shadow-glow">
-              <Building2 className="size-5 text-primary-foreground" />
-            </div>
-            <span className="font-semibold tracking-tight text-lg">Aurix</span>
+          <a href="#" className="flex items-center gap-2.5">
+            <BrandMark className="size-9" />
+            <span className="font-semibold tracking-tight text-lg">SyncLiving</span>
           </a>
           <nav className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
             {links.map((l) => (
@@ -35,21 +35,24 @@ export function Navbar() {
             ))}
           </nav>
           <div className="hidden md:flex items-center gap-3">
-            <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground">Sign in</a>
+            <ThemeToggle />
             <a href="#contact" className="rounded-xl bg-hero-gradient px-4 py-2 text-sm font-medium text-primary-foreground shadow-glow hover:opacity-90 transition">
-              Request Demo
+              Get Early Access
             </a>
           </div>
-          <button onClick={() => setOpen(!open)} className="md:hidden text-foreground">
-            <Menu className="size-6" />
-          </button>
+          <div className="md:hidden flex items-center gap-2">
+            <ThemeToggle />
+            <button onClick={() => setOpen(!open)} className="text-foreground">
+              <Menu className="size-6" />
+            </button>
+          </div>
         </div>
         {open && (
           <div className="md:hidden glass mt-2 rounded-2xl p-4 flex flex-col gap-3">
             {links.map((l) => (
               <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="text-sm text-muted-foreground">{l.label}</a>
             ))}
-            <a href="#contact" className="rounded-xl bg-hero-gradient px-4 py-2 text-sm font-medium text-primary-foreground text-center">Request Demo</a>
+            <a href="#contact" className="rounded-xl bg-hero-gradient px-4 py-2 text-sm font-medium text-primary-foreground text-center">Get Early Access</a>
           </div>
         )}
       </div>

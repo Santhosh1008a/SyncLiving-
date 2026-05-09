@@ -9,6 +9,7 @@ import {
 } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
+import { ThemeProvider } from "@/components/site/ThemeProvider";
 
 function NotFoundComponent() {
   return (
@@ -72,11 +73,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Aurix — Smart Apartment Management Platform" },
-      { name: "description", content: "AI-powered smart apartment management. Visitor entry, parking, payments, and security — all in one elegant platform." },
-      { name: "author", content: "Aurix" },
-      { property: "og:title", content: "Aurix — Smart Apartment Management" },
-      { property: "og:description", content: "Luxury smart living powered by AI." },
+      { title: "SyncLiving — Smart Apartment Management Platform" },
+      { name: "description", content: "SyncLiving is the AI-powered platform for modern apartment communities — visitor entry, parking, payments and security in one elegant experience." },
+      { name: "author", content: "SyncLiving" },
+      { property: "og:title", content: "SyncLiving — Smart Apartment Management" },
+      { property: "og:description", content: "AI-powered apartment operations, designed for secure smart living." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
@@ -96,9 +97,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <head>
         <HeadContent />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('syncliving-theme')||'dark';var d=document.documentElement;d.classList.toggle('dark',t==='dark');}catch(e){}})();`,
+          }}
+        />
       </head>
       <body>
         {children}
@@ -113,7 +119,9 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <Outlet />
+      <ThemeProvider>
+        <Outlet />
+      </ThemeProvider>
     </QueryClientProvider>
   );
 }
